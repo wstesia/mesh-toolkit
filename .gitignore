@@ -1,0 +1,5 @@
+build*/
+*.stl
+*.obj
+!tests/data/*
+.DS_Store
